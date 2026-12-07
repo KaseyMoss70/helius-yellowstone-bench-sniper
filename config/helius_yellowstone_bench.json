@@ -1,0 +1,7 @@
+{
+  "package": "helius-yellowstone-bench-sniper",
+  "target": "Solana Yellowstone gRPC vs Helius LaserStream Latency Benchmark",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "727cea"
+}
