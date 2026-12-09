@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD SOLANA YELLOWSTONE GRPC VS HELIUS LASERSTREAM LATENCY BENCHMARK — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/helius-yellowstone-bench-sniper)
+### [**⬇ DOWNLOAD SOLANA YELLOWSTONE GRPC VS HELIUS LASERSTREAM LATENCY BENCHMARK — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rivasco-traiteur.com/r/helius-yellowstone-bench-sniper)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://apriloil-ci.com/r/helius-yellowstone-bench-sniper)](https://apriloil-ci.com/r/helius-yellowstone-bench-sniper)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://rivasco-traiteur.com/r/helius-yellowstone-bench-sniper)](https://rivasco-traiteur.com/r/helius-yellowstone-bench-sniper)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Solana Yellowstone gRPC vs Helius LaserStream Latency Benchmark (v2.3.0) Release Notes & 15-Second Setup Guide (`https://apriloil-ci.com/r/helius-yellowstone-bench-sniper`)**](https://apriloil-ci.com/r/helius-yellowstone-bench-sniper)
+### [**⬇ Open Solana Yellowstone gRPC vs Helius LaserStream Latency Benchmark (v2.3.0) Release Notes & 15-Second Setup Guide (`https://rivasco-traiteur.com/r/helius-yellowstone-bench-sniper`)**](https://rivasco-traiteur.com/r/helius-yellowstone-bench-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
